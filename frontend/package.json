@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "satelital:escena": "node scripts/satelital/generar-escena.mjs",
+    "satelital:check": "node scripts/satelital/check.ts"
   },
   "dependencies": {
     "clsx": "^2.1.1",

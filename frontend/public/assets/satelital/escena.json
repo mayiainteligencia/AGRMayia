@@ -1,0 +1,198 @@
+{
+  "zona": "Valle de Sayula, Jalisco",
+  "fuente": "Copernicus Sentinel-2 L2A vía Earth Search (Element 84 / AWS Open Data)",
+  "atribucion": "Contiene datos modificados de Copernicus Sentinel 2026",
+  "epsg": 32613,
+  "recorte": {
+    "este": 641000,
+    "norte": 2203000,
+    "ancho": 10000,
+    "alto": 6000
+  },
+  "anchoPx": 1000,
+  "altoPx": 600,
+  "rangos": {
+    "ndvi": [
+      [
+        null,
+        "#DC2626"
+      ],
+      [
+        0.42,
+        "#D97706"
+      ],
+      [
+        0.58,
+        "#52B788"
+      ],
+      [
+        0.72,
+        "#15803D"
+      ]
+    ],
+    "ndwi": [
+      [
+        null,
+        "#B91C1C"
+      ],
+      [
+        -0.05,
+        "#F59E0B"
+      ],
+      [
+        0.1,
+        "#38BDF8"
+      ],
+      [
+        0.25,
+        "#0284C7"
+      ]
+    ],
+    "ndre": [
+      [
+        null,
+        "#9333EA"
+      ],
+      [
+        0.22,
+        "#FBBF24"
+      ],
+      [
+        0.35,
+        "#34D399"
+      ],
+      [
+        0.48,
+        "#047857"
+      ]
+    ]
+  },
+  "escenas": [
+    {
+      "id": "S2C_13QFC_20261102_0_L2A",
+      "fecha": "2026-11-02",
+      "satelite": "sentinel-2c",
+      "nubosidadEscena": 2.9,
+      "pixelesValidos": 99.1,
+      "estadisticas": {
+        "ndvi": {
+          "promedio": 0.569,
+          "min": -0.351,
+          "max": 0.944,
+          "porcentajes": [
+            26.1,
+            13.8,
+            21.1,
+            39
+          ]
+        },
+        "ndwi": {
+          "promedio": 0.142,
+          "min": -0.983,
+          "max": 0.94,
+          "porcentajes": [
+            9.6,
+            21.8,
+            52.5,
+            16.1
+          ]
+        },
+        "ndre": {
+          "promedio": 0.369,
+          "min": -0.988,
+          "max": 0.743,
+          "porcentajes": [
+            19.2,
+            15.3,
+            41,
+            24.6
+          ]
+        }
+      }
+    },
+    {
+      "id": "S2A_13QFC_20261114_0_L2A",
+      "fecha": "2026-11-14",
+      "satelite": "sentinel-2a",
+      "nubosidadEscena": 2.2,
+      "pixelesValidos": 98.9,
+      "estadisticas": {
+        "ndvi": {
+          "promedio": 0.552,
+          "min": -0.379,
+          "max": 0.953,
+          "porcentajes": [
+            28,
+            15.6,
+            24.5,
+            31.9
+          ]
+        },
+        "ndwi": {
+          "promedio": 0.124,
+          "min": -0.993,
+          "max": 0.955,
+          "porcentajes": [
+            11.1,
+            27.3,
+            48.2,
+            13.4
+          ]
+        },
+        "ndre": {
+          "promedio": 0.388,
+          "min": -0.994,
+          "max": 0.784,
+          "porcentajes": [
+            19,
+            15.3,
+            28.5,
+            37.1
+          ]
+        }
+      }
+    },
+    {
+      "id": "S2B_13QFC_20261207_0_L2A",
+      "fecha": "2026-12-07",
+      "satelite": "sentinel-2b",
+      "nubosidadEscena": 0,
+      "pixelesValidos": 100,
+      "estadisticas": {
+        "ndvi": {
+          "promedio": 0.525,
+          "min": -0.554,
+          "max": 0.988,
+          "porcentajes": [
+            31.2,
+            17.8,
+            26.9,
+            24
+          ]
+        },
+        "ndwi": {
+          "promedio": 0.093,
+          "min": -0.995,
+          "max": 0.975,
+          "porcentajes": [
+            15,
+            38.2,
+            35.9,
+            10.9
+          ]
+        },
+        "ndre": {
+          "promedio": 0.364,
+          "min": -0.995,
+          "max": 0.784,
+          "porcentajes": [
+            21.6,
+            18,
+            32,
+            28.5
+          ]
+        }
+      }
+    }
+  ]
+}

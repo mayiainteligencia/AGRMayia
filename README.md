@@ -287,6 +287,13 @@ Referencia de cada sección del sidebar. En la barra lateral cada ítem muestra 
 - **Control Inteligente de Decisiones** — Centro de mando tipo Jarvis. Por cada sección un módulo con información, alertas emergentes que rotan y una palanca financiera del tema; agente IA visible, sugerencias con confirmación y barra de automatización activable. Header con reloj vivo, KPIs y ticker EN VIVO.
 - **Comando Central** — Núcleo IA en 3D (canvas) que gira y pulsa, con flujo de datos entre las tarjetas laterales y el átomo. Al tocar el núcleo da lecturas/sugerencias de MAYIA y navega a la sección relacionada. Tarjetas laterales por sección (glass 3D) que se ocultan/llaman.
 
+- **Inteligencia Satelital** — Propuesta para Gobierno.
+  - **Real:** la sección «Escena real», con imágenes Sentinel-2 del valle de Sayula (2-nov, 14-nov y 7-dic-2026) e índices NDVI, NDWI y NDRE calculados por nosotros. Los archivos están en `frontend/public/assets/satelital/`, así que funciona sin internet.
+  - **Simulado:** polígonos, productores, apoyos, alertas, gráficas y conexión con otros satélites (`data/satelital.dummy.ts`).
+  - **Regenerar la escena:** `npm run satelital:escena` (requiere internet y Node 22.18 o superior; no usa cuentas ni claves). Las fechas y la zona se cambian al inicio de `scripts/satelital/generar-escena.mjs`. Revisar cada imagen a ojo: la máscara oficial de nubes no detecta toda la bruma.
+  - **Verificar datos:** `npm run satelital:check`.
+  - **Proveedores evaluados:** `docs/PROVEEDORES_SATELITALES.md`.
+
 ### Cadena de Valor
 - **Cedís** — Centros de distribución: ocupación, cadena de frío, costo logístico y merma en tránsito. Contiene KPIs, alertas y palancas financieras (WACC, apalancamiento operativo) con recomendaciones de decisión.
 - **Agricultores Menores** — Red de productores: acopio, calidad por zona, anticipos y dispersión de pagos. Tabla de liquidación, alertas y palancas financieras (deuda/capital, ROE vs ROA).

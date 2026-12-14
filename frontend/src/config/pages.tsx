@@ -42,6 +42,7 @@ import { AcademiaCapacitacion } from '../features/academia/AcademiaCapacitacion'
 import { CosechaSiembra } from '../features/cosechaSiembra/CosechaSiembra';
 import { PlagasEnfermedades } from '../features/plagasEnfermedades/PlagasEnfermedades';
 import { CamposRanchos } from '../features/camposRanchos/CamposRanchos';
+import { InteligenciaSatelital } from '../features/inteligenciaSatelital/InteligenciaSatelital';
 
 /**
  * Mapa de overrides: id → componente real.
@@ -87,6 +88,7 @@ export const PAGE_OVERRIDES: Record<string, ReactNode> = {
   'cosecha-siembra':        <CosechaSiembra />,
   'plagas-enfermedades':    <PlagasEnfermedades />,
   'campos-ranchos':         <CamposRanchos />,
+  'inteligencia-satelital': <InteligenciaSatelital />,
 };
 
 /** Set de ids que sí tienen contenido implementado. */

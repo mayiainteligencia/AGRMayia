@@ -8,9 +8,10 @@ import {
   ArrowRight, Clock, TrendingUp, Zap, Bot, Radio as RadioIcon,
   Users, FlaskConical, Snowflake, Warehouse, HeartHandshake, Boxes, LogIn,
   BarChart3, Cloud, Thermometer, History, Apple, Sparkles, ShieldAlert,
-  Server, MonitorSmartphone, Layers, Droplets, Gauge, CalendarDays, Percent, Network,
+  Server, MonitorSmartphone, Layers, Droplets, Gauge, CalendarDays, Percent, Network, Satellite,
 } from 'lucide-react';
 import { brandingConfig } from '../../config/branding';
+import { SAT_POLYGONS, poligonosConAlerta, promedioNdvi, superficieSinDiscrepancia } from '../inteligenciaSatelital/data/satelital.dummy';
 import { HeroCard } from '../../components/modules/dashboardModules/Herocard';
 import { Sugerencia } from '../../components/command/CommandKit';
 import { useNav } from '../../config/navContext';
@@ -177,6 +178,10 @@ const LABORATORIO: Modulo = {
 
 /* ── Resto de módulos (grid) ───────────────────────────── */
 const MODULOS: Modulo[] = [
+  { id: 'inteligencia-satelital', titulo: 'Inteligencia Satelital (simulado)', icon: Satellite, color: C.primario,
+    stats: [{ label: 'Con alerta', value: `${poligonosConAlerta()} de ${SAT_POLYGONS.length}` }, { label: 'NDVI prom.', value: promedioNdvi(2).toFixed(2) }],
+    alertas: [{ sev: 'warn', texto: 'Estrés hídrico en Municipio B (NDWI -0.09)', sugerencia: 'Enviar brigada hídrica a verificar' }, { sev: 'crit', texto: 'Sin señal de cultivo en Municipio F (490 ha)', sugerencia: 'Solicitar verificación en campo' }],
+    palanca: { nombre: 'Superficie sin discrepancia', valor: `${superficieSinDiscrepancia().toFixed(1)}%`, consejo: 'Las imágenes disponibles ayudan a decidir qué predios verificar primero en campo.' }, span: 2 },
   { id: 'cooler-empaque', titulo: 'Cooler y Empaque', icon: Snowflake, color: C.info,
     stats: [{ label: 'Cadena de frío', value: '99.4%' }, { label: 'Rechazo', value: '3.1%' }],
     alertas: [{ sev: 'warn', texto: 'Cámara 3 a 1.6 °C', sugerencia: 'Reubicar lote y revisar compresor' }, { sev: 'ok', texto: 'Línea 2 empacando 320 cajas/h', sugerencia: 'Mantener ritmo actual' }],

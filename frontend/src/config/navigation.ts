@@ -18,7 +18,7 @@ import {
   CalendarDays, Percent, Network,
   Radio, ScanEye,
   Warehouse, HeartHandshake, ShieldAlert, Server, MonitorSmartphone, Bot,
-  Atom, Store, GraduationCap as GradCapIcon, Globe2,
+  Atom, Store, GraduationCap as GradCapIcon, Globe2, Satellite,
 } from 'lucide-react';
 
 export interface NavItem {
@@ -41,6 +41,7 @@ export const NAV_GROUPS: NavGroup[] = [
     label: 'Principal',
     items: [
       { id: 'comando-central', label: 'Comando Central', icon: Atom, description: 'Núcleo IA en 3D — orquestación viva de todas las secciones' },
+      { id: 'inteligencia-satelital', label: 'Inteligencia Satelital', icon: Satellite, description: 'Demo para Gobierno: escena Sentinel-2 real y visor territorial simulado' },
       { id: 'modulos-dashboard', label: 'Módulos Comerciales', icon: Store, description: '14 departamentos · 8 paquetes — vista comercial de la plataforma' },
       { id: 'control-decisiones', label: 'Control Inteligente de Decisiones', icon: Cpu, description: 'Centro de mando: decisiones rápidas por sección con IA' },
       { id: 'panel-principal', label: 'Panel Principal', icon: LayoutDashboard, description: 'Vista global de operación' },
