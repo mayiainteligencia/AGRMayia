@@ -17,7 +17,7 @@ const { colores } = brandingConfig;
 
 /* ── Insights del núcleo ───────────────────────────────── */
 const INSIGHTS: { texto: string; seccion: string; label: string }[] = [
-  { texto: 'Simulación satelital: estrés hídrico en Municipio B (NDWI -0.09) y un polígono por verificar en Municipio F.', seccion: 'inteligencia-satelital', label: 'Inteligencia Satelital' },
+  { texto: 'Satelital (en desarrollo): estrés hídrico en Municipio B (NDWI -0.09) y un polígono por verificar en Municipio F.', seccion: 'inteligencia-satelital', label: 'Inteligencia Satelital' },
   { texto: 'Detecté saturación en CEDIS Los Reyes (92%). Sugiero desviar 8 t a CEDIS Bajío antes de la cosecha del jueves.', seccion: 'cedis', label: 'Cedís' },
   { texto: 'Cadena de frío fuera de rango en cámara 3. Recomiendo reubicar el lote y revisar el compresor de inmediato.', seccion: 'cooler-empaque', label: 'Cooler y Empaque' },
   { texto: 'Cartera vencida de $512K en Central de Abastos. Sugiero suspender despacho y renegociar el plazo.', seccion: 'clientes', label: 'Clientes' },

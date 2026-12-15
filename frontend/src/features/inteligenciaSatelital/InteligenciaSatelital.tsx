@@ -174,14 +174,14 @@ export const InteligenciaSatelital: React.FC = () => {
     },
     {
       key: 'subsidioMxn',
-      header: 'Apoyo simulado',
+      header: 'Apoyo',
       align: 'right',
       nowrap: true,
       render: r => <span style={{ fontWeight: 600 }}>{fmtMxn(r.subsidioMxn)}</span>,
     },
     {
       key: 'status',
-      header: 'Estado simulado',
+      header: 'Estado',
       render: r => {
         const cfg = STATUS_BADGE[r.status];
         return <Badge variant={cfg.variant}>{cfg.label}</Badge>;
@@ -320,7 +320,7 @@ export const InteligenciaSatelital: React.FC = () => {
                 Fuente Satelital Elegida
               </span>
               <span style={{ fontSize: 10, fontWeight: 700, padding: '2px 8px', borderRadius: 20, background: 'rgba(16,185,129,0.2)', color: '#6EE7B7' }}>
-                SIMULADA
+                EN DESARROLLO
               </span>
             </div>
             <div style={{ fontSize: 15, fontWeight: 700, marginBottom: 2 }}>{source.nombre}</div>
@@ -341,8 +341,8 @@ export const InteligenciaSatelital: React.FC = () => {
       }}>
         <AlertTriangle size={16} style={{ flexShrink: 0, marginTop: 1 }} />
         <span>
-          <strong>Demostración con datos simulados.</strong> Solo la sección «Escena real» usa imágenes satelitales reales.
-          Los polígonos, productores, apoyos y alertas son ficticios y no describen a ningún predio ni beneficiario.
+          <strong>Módulo en desarrollo.</strong> Solo la sección «Escena real» usa imágenes satelitales reales.
+          Las cifras del visor (polígonos, productores, apoyos y alertas) son de ejemplo y no describen a ningún predio ni beneficiario.
         </span>
       </div>
 
@@ -352,7 +352,7 @@ export const InteligenciaSatelital: React.FC = () => {
       <AgentStrip
         agente="BRAIN™ #S — Percepción Remota & Geointeligencia"
         rol="Motor Multi-Satelital"
-        estado="Simulación"
+        estado="En desarrollo"
         icon={Satellite}
         acciones={[
           `Ingestando teselas de ${source.nombre} (${source.resolucion})…`,
@@ -387,7 +387,7 @@ export const InteligenciaSatelital: React.FC = () => {
         </div>
         <p style={{ margin: '10px 0 0', fontSize: 12, color: colores.textoOscuro }}>
           <strong>Valor agregado ({source.nombre}):</strong> {source.ventaja} · <strong>Bandas:</strong> {source.bandas} ·{' '}
-          <strong>Nubosidad simulada:</strong> {source.nubosidadTipica}
+          <strong>Nubosidad típica:</strong> {source.nubosidadTipica}
         </p>
       </Card>
 
@@ -395,7 +395,7 @@ export const InteligenciaSatelital: React.FC = () => {
       <div className="rg-4">
         <StatCard
           id={101}
-          label="Superficie Simulada"
+          label="Superficie Total"
           value={SUPERFICIE_TOTAL.toLocaleString('es-MX')}
           unit="ha"
           accentColor="#2D6A4F"
@@ -403,7 +403,7 @@ export const InteligenciaSatelital: React.FC = () => {
         />
         <StatCard
           id={102}
-          label="NDVI Promedio Simulado"
+          label="NDVI Promedio"
           value={tieneNdvi ? avgNdvi : 'n/d'}
           unit={!tieneNdvi ? 'esta fuente no lo mide' : deltaNdvi === null ? 'promedio' : `${deltaNdvi > 0 ? '+' : ''}${deltaNdvi.toFixed(2)} en 15 días`}
           accentColor="#059669"
@@ -413,7 +413,7 @@ export const InteligenciaSatelital: React.FC = () => {
           id={103}
           label="Polígonos con Alerta"
           value={String(poligonosConAlerta())}
-          unit={`de ${SAT_POLYGONS.length} simulados`}
+          unit={`de ${SAT_POLYGONS.length} polígonos`}
           accentColor="#D97706"
           icon={<AlertTriangle size={18} />}
         />
@@ -421,7 +421,7 @@ export const InteligenciaSatelital: React.FC = () => {
           id={104}
           label="Superficie sin Discrepancia"
           value={superficieSinDiscrepancia().toFixed(1)}
-          unit="% simulado"
+          unit="%"
           accentColor="#0284C7"
           icon={<ShieldCheck size={18} />}
         />
@@ -432,7 +432,7 @@ export const InteligenciaSatelital: React.FC = () => {
       ════════════════════════════════════════════ */}
       <Card padding={20}>
         <SectionHeader
-          title="Visor Territorial con Datos Simulados"
+          title="Visor Territorial · En desarrollo"
           subtitle="Selecciona una capa espectral, según lo que permita el satélite elegido, y recorre la línea temporal. El estado y el hallazgo corresponden siempre al pase actual"
           action={
             <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
@@ -527,7 +527,7 @@ export const InteligenciaSatelital: React.FC = () => {
                   color: '#D1FAE5', fontSize: 10.5, fontWeight: 700, fontFamily: 'monospace',
                 }}>
                   <span style={{ width: 7, height: 7, borderRadius: '50%', background: '#52B788', animation: 'sat-pulse 1.6s infinite' }} />
-                  SIMULACIÓN · {source.resolucion}
+                  EN DESARROLLO · {source.resolucion}
                 </div>
                 <div style={{
                   padding: '4px 10px', borderRadius: 20,
@@ -788,7 +788,7 @@ export const InteligenciaSatelital: React.FC = () => {
               borderLeft: `3.5px solid ${selectedPoly.status === 'optimo' ? colores.exito : selectedPoly.status === 'estres' ? colores.advertencia : colores.peligro}`,
             }}>
               <div style={{ fontSize: 11, fontWeight: 800, color: colores.textoClaro, textTransform: 'uppercase', letterSpacing: '0.05em', marginBottom: 4 }}>
-                Hallazgo Simulado · Pase Actual
+                Hallazgo de ejemplo · Pase Actual
               </div>
               <p style={{ margin: 0, fontSize: 12.5, color: colores.textoMedio, lineHeight: 1.45 }}>
                 {selectedPoly.anomalia}
@@ -810,8 +810,8 @@ export const InteligenciaSatelital: React.FC = () => {
       <div className="rg-2">
         <Card>
           <SectionHeader
-            title={`NDVI Simulado en el Tiempo — ${selectedPoly.claveSiap}`}
-            subtitle={tieneNdvi ? 'Datos simulados: NDVI contra curva esperada y umbral de referencia (0.35)' : `${source.nombre} no mide NDVI; la curva vendría de una fuente óptica`}
+            title={`NDVI en el Tiempo — ${selectedPoly.claveSiap}`}
+            subtitle={tieneNdvi ? 'NDVI contra curva esperada y umbral de referencia (0.35)' : `${source.nombre} no mide NDVI; la curva vendría de una fuente óptica`}
           />
           <div style={{ width: '100%', height: 250 }}>
             <ResponsiveContainer width="100%" height="100%">
@@ -828,7 +828,7 @@ export const InteligenciaSatelital: React.FC = () => {
                 <Tooltip content={<CustomTooltip />} />
                 <ReferenceLine y={0.35} stroke="#DC2626" strokeDasharray="4 4" label={{ value: 'Umbral Siniestro (0.35)', fill: '#DC2626', fontSize: 10, position: 'insideTopRight' }} />
                 <Area type="monotone" dataKey="ndviEsperado" name="Esperado Fenológico" stroke="#9CA3AF" strokeDasharray="5 5" fill="none" strokeWidth={2} />
-                <Area type="monotone" dataKey="ndviReal" name="NDVI simulado" stroke="#2D6A4F" fill="url(#satNdviGrad)" strokeWidth={2.5} />
+                <Area type="monotone" dataKey="ndviReal" name="NDVI del polígono" stroke="#2D6A4F" fill="url(#satNdviGrad)" strokeWidth={2.5} />
               </AreaChart>
             </ResponsiveContainer>
           </div>
@@ -836,7 +836,7 @@ export const InteligenciaSatelital: React.FC = () => {
 
         <Card>
           <SectionHeader
-            title="Superficie Simulada por Estado"
+            title="Superficie por Estado"
             subtitle="Suma de los 9 polígonos de demostración, en hectáreas"
           />
           <div style={{ width: '100%', height: 250 }}>
@@ -960,7 +960,7 @@ export const InteligenciaSatelital: React.FC = () => {
           />
         </Card>
 
-        <LiveFeed items={feed} titulo="Actividad simulada" />
+        <LiveFeed items={feed} titulo="Actividad (en desarrollo)" />
       </div>
     </div>
   );

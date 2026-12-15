@@ -178,7 +178,7 @@ const LABORATORIO: Modulo = {
 
 /* ── Resto de módulos (grid) ───────────────────────────── */
 const MODULOS: Modulo[] = [
-  { id: 'inteligencia-satelital', titulo: 'Inteligencia Satelital (simulado)', icon: Satellite, color: C.primario,
+  { id: 'inteligencia-satelital', titulo: 'Inteligencia Satelital (en desarrollo)', icon: Satellite, color: C.primario,
     stats: [{ label: 'Con alerta', value: `${poligonosConAlerta()} de ${SAT_POLYGONS.length}` }, { label: 'NDVI prom.', value: promedioNdvi(2).toFixed(2) }],
     alertas: [{ sev: 'warn', texto: 'Estrés hídrico en Municipio B (NDWI -0.09)', sugerencia: 'Enviar brigada hídrica a verificar' }, { sev: 'crit', texto: 'Sin señal de cultivo en Municipio F (490 ha)', sugerencia: 'Solicitar verificación en campo' }],
     palanca: { nombre: 'Superficie sin discrepancia', valor: `${superficieSinDiscrepancia().toFixed(1)}%`, consejo: 'Las imágenes disponibles ayudan a decidir qué predios verificar primero en campo.' }, span: 2 },
